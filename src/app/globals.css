@@ -5,12 +5,12 @@
 @tailwind utilities;
 
 :root {
-  --lilac-light: #f0e9ff;
-  --lilac-mid:   #c4a8ff;
-  --lilac-main:  #8b4fff;
-  --lilac-deep:  #5718ba;
-  --dark:        #0f0a1e;
-  --dark-card:   #1a1030;
+  --accent-light: #eef5f2;
+  --accent-mid:   #5a9e8f;
+  --accent-main:  #1a6b5c;
+  --accent-deep:  #0d3d34;
+  --dark:         #141816;
+  --dark-card:    #1a2220;
 }
 
 * { box-sizing: border-box; }
@@ -18,18 +18,10 @@
 html { scroll-behavior: smooth; }
 
 body {
-  background: #fdfbff;
-  color: #0f0a1e;
+  background: #f7f9f8;
+  color: #141816;
   font-family: 'DM Sans', sans-serif;
   overflow-x: hidden;
-}
-
-/* Blob shapes */
-.blob {
-  border-radius: 60% 40% 55% 45% / 45% 55% 40% 60%;
-}
-.blob-2 {
-  border-radius: 40% 60% 45% 55% / 55% 45% 60% 40%;
 }
 
 /* Skill bar animation */
@@ -51,14 +43,6 @@ body {
   animation: fadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* Floating */
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-14px); }
-}
-
-.floating { animation: float 4s ease-in-out infinite; }
-
 /* Nav link underline */
 .nav-link {
   position: relative;
@@ -69,7 +53,7 @@ body {
   position: absolute;
   bottom: 0; left: 0;
   width: 0; height: 2px;
-  background: var(--lilac-main);
+  background: var(--accent-main);
   transition: width 0.3s ease;
 }
 .nav-link:hover::after { width: 100%; }
@@ -80,10 +64,10 @@ body {
 }
 .card-lift:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(139, 79, 255, 0.18);
+  box-shadow: 0 20px 40px rgba(26, 107, 92, 0.12);
 }
 
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--lilac-light); }
-::-webkit-scrollbar-thumb { background: var(--lilac-mid); border-radius: 3px; }
+::-webkit-scrollbar-track { background: var(--accent-light); }
+::-webkit-scrollbar-thumb { background: var(--accent-mid); border-radius: 3px; }
