@@ -1,25 +1,5 @@
-import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Experience from "@/components/Experience";
-import Projects from "@/components/Projects";
-import Hackathons from "@/components/Hackathons";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
+import FlipBook from "@/components/flipbook/FlipBook";
 
 export default function Home() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Experience />
-        <Projects />
-        <Hackathons />
-        <Contact />
-      </main>
-      <Footer />
-    </>
-  );
+  return <FlipBook />;
 }

@@ -8,22 +8,26 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        lilac: {
-          50:  "#f5f0ff",
-          100: "#ede5ff",
-          200: "#ddd0ff",
-          300: "#c4a8ff",
-          400: "#a87aff",
-          500: "#8b4fff",
-          600: "#7a2ef5",
-          700: "#681de0",
-          800: "#5718ba",
-          900: "#481597",
+        ink: {
+          DEFAULT: "#3d2b1f",
+          light:   "#6b5647",
+          muted:   "#8a7565",
+        },
+        journal: {
+          accent:  "#c17f59",
+          brown:   "#8b5a3c",
+          sage:    "#6b7c5c",
+          paper:   "#faf6ee",
+          warm:    "#f0e8d8",
+          tape:    "#e8d4a8",
+          border:  "#d4c4a8",
         },
       },
       fontFamily: {
-        display: ["'Playfair Display'", "serif"],
-        body: ["'DM Sans'", "sans-serif"],
+        hand: ["'Caveat'", "cursive"],
+        script: ["'Patrick Hand'", "cursive"],
+        display: ["'Caveat'", "cursive"],
+        body: ["'Patrick Hand'", "cursive"],
       },
     },
   },
